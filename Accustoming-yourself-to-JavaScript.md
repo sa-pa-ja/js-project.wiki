@@ -1,0 +1,1 @@
+JavaScript was designed to feel familiar. With syntax reminiscent of Java and constructs common to many scripting languages (such as functions, arrays, dictionaries, and regular expresions), JavaScript seems like a quick learn to anyone with a little programming experience.
